@@ -122,6 +122,24 @@ generative Bayesian model where the source data cannot support one.
 Market prices are a light input and comparison point, not the target. Replay
 frames include only evidence available at that timestamp.
 
+## Working Paper
+
+[SignalOS: An Auditable News-Driven Hazard Model for Political Event Forecasting,
+Evaluated Against a Prediction Market](https://ilgazkuscu.github.io/p/paper-signalos.html)
+(working paper, December 2026,
+[PDF](https://ilgazkuscu.github.io/files/Kuscu_2026_SignalOS_working_paper.pdf)).
+
+The data behind the paper's Figure 1 is public. The April 30 row of Table 1 can
+be recomputed from it:
+
+```bash
+curl -sO https://ilgazkuscu.github.io/js/signalos-data.js
+node -e "const w={};new Function('window',require('fs').readFileSync('signalos-data.js','utf8'))(w);const f=w.SO_DATA.frames;const b=i=>(f.reduce((a,r)=>a+(r[i]/100)**2,0)/f.length).toFixed(3);console.log('Polymarket',b(1),'SignalOS',b(2),'without news',b(3))"
+# Polymarket 0.152 SignalOS 0.068 without news 0.068
+```
+
+This repository does not yet document how to reproduce the other seven rows.
+
 ## Change Control
 
 - Product releases use Semantic Versioning; the current modular baseline is
