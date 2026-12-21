@@ -4,6 +4,7 @@ SignalOS turns fast-moving public news into an inspectable prediction: what
 changed, how strongly it matters, and why the current belief moved.
 
 [Live showcase](https://signalos-showcase.vercel.app/showcase) ·
+[Working paper](https://ilgazkuscu.github.io/p/paper-signalos.html) ·
 [Architecture](docs/architecture.md) ·
 [Module map](docs/repo-map.md) ·
 [Documentation](docs/README.md) ·
