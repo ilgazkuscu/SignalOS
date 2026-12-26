@@ -1,7 +1,14 @@
 # SignalOS
 
-SignalOS turns fast-moving public news into an inspectable prediction: what
-changed, how strongly it matters, and why the current belief moved.
+SignalOS turns public news into a forecast of political events and shows what
+changed, how much it matters, and why the forecast moved.
+
+By [Ilgaz Kuscu](https://ilgazkuscu.github.io), The George Washington University.
+
+**Working paper:** *SignalOS: An Auditable News-Driven Hazard Model for Political
+Event Forecasting, Evaluated Against a Prediction Market* (2026).
+[PDF](https://ilgazkuscu.github.io/files/Kuscu_2026_SignalOS_working_paper.pdf) ·
+[Summary](https://ilgazkuscu.github.io/p/paper-signalos.html)
 
 [Live showcase](https://signalos-showcase.vercel.app/showcase) ·
 [Architecture](docs/architecture.md) ·
