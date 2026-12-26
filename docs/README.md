@@ -37,6 +37,9 @@ entry points.
 - [Causal graph](geopolitical-thesis/causal-graph.md)
 - [Wording risk](wording-risk.md)
 
+Planning notes and prompts live in [`internal/`](internal/). Desktop launchers live
+in `scripts/launch/`.
+
 Documents named as audits, logs, implementation summaries, or task plans are
 historical evidence. They explain how decisions were made but do not override
 the maintained architecture, module APIs, or versioning contract.
